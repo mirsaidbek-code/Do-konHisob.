@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Do'konHisob — progress</title>
+<style>
+  :root{--ink:#17223B;--paper:#F7F5EF;--soft:#5A6478;--line:#E2DCCF;--card:#fff;--accent:#C85A17;--ok:#1F7A4D;--okbg:#E4F2EA}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+  main{max-width:960px;margin:0 auto;padding:48px 24px 64px}
+  .eyebrow{font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--accent);font-weight:700;margin:0 0 8px}
+  h1{font-size:34px;line-height:1.15;margin:0}
+  .holat{color:var(--soft);margin:8px 0 0;font-size:18px}
+  .hero{display:flex;gap:32px;align-items:center;margin:32px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px}
+  .ring{flex:none;width:132px;height:132px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--accent) 0deg,var(--line) 0)}
+  .ring div{width:104px;height:104px;border-radius:50%;background:var(--card);display:grid;place-items:center;font-size:30px;font-weight:800}
+  .hero-son{font-size:20px;margin:0}
+  .hero-son b{font-size:28px}
+  .hero p.kichik{color:var(--soft);margin:6px 0 0}
+  h2{font-size:20px;margin:0 0 12px}
+  .grid{display:grid;gap:16px}
+  .sprint{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+  .sprint.joriy{border:2px solid var(--accent)}
+  .sprint summary{list-style:none;cursor:pointer}
+  .sprint summary::-webkit-details-marker{display:none}
+  .sp-top{display:flex;justify-content:space-between;gap:12px;align-items:center}
+  .sp-nom{font-weight:700;font-size:18px}
+  .sp-maqsad{color:var(--soft);margin:6px 0 0}
+  .sp-son{color:var(--soft);margin:6px 0 0;font-size:14px}
+  .bar{height:10px;background:var(--line);border-radius:99px;margin-top:14px;overflow:hidden}
+  .fill{height:100%;background:var(--accent);border-radius:99px}
+  .tugadi .fill{background:var(--ok)}
+  .pill{font-size:12px;font-weight:700;padding:4px 10px;border-radius:99px;background:var(--line);color:var(--ink);white-space:nowrap}
+  .pill.tugadi{background:var(--okbg);color:var(--ok)}
+  .pill.joriy{background:var(--accent);color:#fff}
+  .tasks{list-style:none;padding:0;margin:16px 0 0;border-top:1px solid var(--line)}
+  .tasks li{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+  .tasks li.ok span:last-child{color:var(--soft);text-decoration:line-through}
+  .box{flex:none;width:22px;height:22px;border:2px solid var(--line);border-radius:6px;display:grid;place-items:center;font-size:14px;color:#fff}
+  .tasks li.ok .box{background:var(--ok);border-color:var(--ok)}
+  .bosh{color:var(--soft)}
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin-top:16px}
+  .panel p{margin:0}
+  .log{list-style:none;padding:0;margin:0}
+  .log li{padding:8px 0;border-bottom:1px solid var(--line);display:flex;gap:12px}
+  .log li:last-child{border-bottom:none}
+  .log-s{flex:none;font-weight:700;color:var(--accent)}
+  code{background:#F1EDE4;padding:1px 6px;border-radius:5px;font-size:.92em}
+  footer{color:var(--soft);font-size:13px;margin-top:40px}
+  @media (max-width:600px){.hero{flex-direction:column;align-items:flex-start}}
+</style>
+</head>
+<body>
+<main>
+  <p class="eyebrow">Loyiha progressi</p>
+  <h1>Do'konHisob</h1>
+  <p class="holat">Hozir: SPRINT 1 — kesim</p>
+
+  <div class="hero">
+    <div class="ring" role="img" aria-label="0 foiz bajarildi"><div>0%</div></div>
+    <div>
+      <p class="hero-son"><b>0</b> / 28 task bajarildi</p>
+      <p class="kichik">0 / 6 sprint yakunlangan</p>
+    </div>
+  </div>
+
+  <h2>Sprintlar</h2>
+  <div class="grid">
+      <details class="sprint joriy" open>
+        <summary>
+          <div class="sp-top">
+            <span class="sp-nom">SPRINT 1 — kesim</span>
+            <span class="pill joriy">Hozirgi</span>
+          </div>
+          <p class="sp-maqsad">Motor amalni (kirim-chiqim va sotuv yozish) boshidan oxirigacha bitta vertikal kesimda ishlatib ko'rish — ekran -&gt; mantiq -&gt; bazaga saqlash -&gt; kassa va sof foyda yangilanishi.</p>
+          <div class="bar"><div class="fill" style="width:0%"></div></div>
+          <p class="sp-son">0 / 4 task · 0%</p>
+        </summary>
+        <ul class="tasks"><li class=""><span class="box"></span><span>Next.js (App Router, TypeScript) + Tailwind CSS + Prisma skeletini yaratish va Neon PostgreSQL bazasiga lokal ulash</span></li><li class=""><span class="box"></span><span>Minimal Prisma modellari (<code>Tovar</code> va <code>Operatsiya</code>) + 4 ta seed tovar (non, sut, suv, choy — kelish/sotish narxi va birliklari bilan) va tovarlar ro'yxati ekrani (<code>dizayn-tz.md</code> va <code>DESIGN.md</code> bo'lsa shularga mos)</span></li><li class=""><span class="box"></span><span>Tezkor sotuv va xarajat kiritish formasi (tovar, miqdor, to'lov turi: naqd/karta/nasiya) — tekshiruvsiz minimal oqim</span></li><li class=""><span class="box"></span><span>Operatsiya yaratish API yo'li (<code>POST /api/operatsiyalar</code>) va kunlik kassa hamda sof foydani ko'rsatuvchi bosh ekran (<code>GET /api/kassa</code>)</span></li></ul>
+      </details>
+      <details class="sprint kutmoqda">
+        <summary>
+          <div class="sp-top">
+            <span class="sp-nom">SPRINT 2 — xotira</span>
+            <span class="pill kutmoqda">Kutmoqda</span>
+          </div>
+          <p class="sp-maqsad">Ma'lumot modeli to'liq shakllansin va do'konning barcha asosiy yozuvlari (tovarlar, sotuvlar, xarajatlar, qarzlar) bazada ishonchli saqlansin.</p>
+          <div class="bar"><div class="fill" style="width:0%"></div></div>
+          <p class="sp-son">0 / 5 task · 0%</p>
+        </summary>
+        <ul class="tasks"><li class=""><span class="box"></span><span>Prisma sxemasini PRD'dagi to'liq 6 ta jadvalga kengaytirish (<code>foydalanuvchilar</code>, <code>dokonlar</code>, <code>dokon_azolari</code>, <code>tovarlar</code>, <code>operatsiyalar</code>, <code>qarzlar</code>) va S1 ma'lumotlarini saqlab qoluvchi migratsiya</span></li><li class=""><span class="box"></span><span>Tovar qo'shish formasi va <code>POST /api/tovarlar</code> (nomi, kelish narxi, sotish narxi, birlik: <code>dona</code>, <code>kg</code>, <code>litr</code>, <code>pachka</code>, <code>blok</code>)</span></li><li class=""><span class="box"></span><span>Tovarlar ro'yxatida nom bo'yicha tezkor qidiruv (<code>GET /api/tovarlar?q=...</code>)</span></li><li class=""><span class="box"></span><span>Xarajat kiritish oqimi (<code>POST /api/xarajatlar</code>): summa, izoh, tur (<code>tovar xaridi</code>, <code>ijara/kommunal</code>, <code>oylik</code>, <code>boshqa</code>) va manba (naqd/karta)</span></li><li class=""><span class="box"></span><span>Nasiya (qarz) yaratish va ro'yxat ekrani (<code>POST /api/qarzlar</code>, <code>GET /api/qarzlar</code>): mijoz ismi, telefoni, summa</span></li></ul>
+      </details>
+      <details class="sprint kutmoqda">
+        <summary>
+          <div class="sp-top">
+            <span class="sp-nom">SPRINT 3 — auth</span>
+            <span class="pill kutmoqda">Kutmoqda</span>
+          </div>
+          <p class="sp-maqsad">Foydalanuvchi Telegram orqali bepul kirsin va har bir rol (Do'kon egasi, Sotuvchi) faqat o'z huquqi doirasidagi amallarni bajara olsin.</p>
+          <div class="bar"><div class="fill" style="width:0%"></div></div>
+          <p class="sp-son">0 / 5 task · 0%</p>
+        </summary>
+        <ul class="tasks"><li class=""><span class="box"></span><span>Telegram Mini App <code>initData</code> HMAC imzosini serverda tekshirish (<code>POST /api/auth/telegram</code>) va HTTP-only sessiya cookie o'rnatish (ism va Telegram raqami saqlanadi)</span></li><li class=""><span class="box"></span><span>Do'kon ochish va sotuvchi uchun bir martalik/maxsus taklif kodi yaratish API'si (<code>POST /api/dokonlar</code>, <code>POST /api/dokonlar/taklif</code>)</span></li><li class=""><span class="box"></span><span>Sotuvchining taklif havolasi/kodi orqali do'konga qo'shilish oqimi (<code>POST /api/dokonlar/qoshilish</code>)</span></li><li class=""><span class="box"></span><span>Rollar va huquqlar tekshiruvi (middleware/guard): do'kon egasi faqat nazorat/hisobot ko'radi va kelish narxini o'zgartira oladi; sotuvchi sotuv/xarajat/qarz kiritadi, sotish narxini o'zgartiradi, eski yozuvni o'chira olmaydi</span></li><li class=""><span class="box"></span><span>Ma'lumotlar izolyatsiyasi: barcha API so'rovlari faqat foydalanuvchi a'zo bo'lgan do'kon ma'lumotlarini qaytarishi</span></li></ul>
+      </details>
+      <details class="sprint kutmoqda">
+        <summary>
+          <div class="sp-top">
+            <span class="sp-nom">SPRINT 4 — chuqurlik</span>
+            <span class="pill kutmoqda">Kutmoqda</span>
+          </div>
+          <p class="sp-maqsad">Holatlar zanjiri, tahrirlash izi, vozvrat, qarz to'lovi va kunlik sof foyda qoidalari haqiqiy minimarket ishida xatosiz ishlasin.</p>
+          <div class="bar"><div class="fill" style="width:0%"></div></div>
+          <p class="sp-son">0 / 5 task · 0%</p>
+        </summary>
+        <ul class="tasks"><li class=""><span class="box"></span><span>Xato yozuvni tahrirlash (<code>PATCH /api/operatsiyalar/[id]</code>): yozuv holati <code>faol</code> -&gt; <code>tahrirlangan</code> ga o'tadi va ekranda tagida &quot;tahrirlangan&quot; belgisi ko'rinadi</span></li><li class=""><span class="box"></span><span>Alohida &quot;Qaytarish (vozvrat)&quot; operatsiyasi (<code>POST /api/operatsiyalar/vozvrat</code>): asl sotuv o'chirilmasdan kassa va foyda to'g'ri kamayadi</span></li><li class=""><span class="box"></span><span>Nasiya to'lovi oqimi (<code>POST /api/qarzlar/[id]/tolov</code>): holat <code>ochiq</code> -&gt; <code>qisman to'landi</code> -&gt; <code>yopildi</code> ga o'tadi va to'langan summa kassaga (naqd/karta) kirim bo'ladi</span></li><li class=""><span class="box"></span><span>Kunlik hisob va sof foyda formulasi: sanaga qarab avtomatik ajralish, naqd/karta/nasiya alohida jami, narx o'zgarganda eski sotuvlar o'z narxida qolishi</span></li><li class=""><span class="box"></span><span>Chegaraviy holatlar: bo'sh ro'yxat, manfiy yoki nol summa/miqdor kiritilmasligi, ikki sotuvchi bir vaqtda kiritsa kassa jami aniq yig'ilishi</span></li></ul>
+      </details>
+      <details class="sprint kutmoqda">
+        <summary>
+          <div class="sp-top">
+            <span class="sp-nom">SPRINT 5 — telegram</span>
+            <span class="pill kutmoqda">Kutmoqda</span>
+          </div>
+          <p class="sp-maqsad"><code>Do'konHisob</code> Telegram Mini App sifatida bot ichida qulay ochilsin va do'kon egasi Telegram bot orqali kunlik hisobot olsin.</p>
+          <div class="bar"><div class="fill" style="width:0%"></div></div>
+          <p class="sp-son">0 / 4 task · 0%</p>
+        </summary>
+        <ul class="tasks"><li class=""><span class="box"></span><span>Telegram bot webhook yo'li (<code>POST /api/telegram/webhook</code>, grammY): <code>/start</code> buyrug'ida Mini App'ni ochuvchi tugma va taklif kodi (<code>start=taklif_...</code>) ni qabul qilish</span></li><li class=""><span class="box"></span><span>Telegram WebApp SDK integratsiyasi: Telegram rang mavzusiga moslashish, orqaga tugmasi (<code>BackButton</code>) va Mini App ichida qulay navigatsiya</span></li><li class=""><span class="box"></span><span>Do'kon egasiga kunlik hisobot xabari yuborish (<code>POST /api/hisobot/kunlik</code> + Vercel Cron yoki qo'lda &quot;Hisobotni Telegramga yuborish&quot; tugmasi): kunlik naqd/karta/nasiya, xarajatlar va sof foyda xulosasi</span></li><li class=""><span class="box"></span><span>Telegram xatolari va bo'sh kun holati: kun davomida operatsiya bo'lmasa ham qisqa, tushunarli xabar ketishi</span></li></ul>
+      </details>
+      <details class="sprint kutmoqda">
+        <summary>
+          <div class="sp-top">
+            <span class="sp-nom">SPRINT 6 — ishga-tushirish</span>
+            <span class="pill kutmoqda">Kutmoqda</span>
+          </div>
+          <p class="sp-maqsad"><code>Do'konHisob</code> bepul hostingda barqaror ishlasin, maxfiylik ofertasi tayyor bo'lsin va mahalladagi birinchi 5-10 ta minimarket real ishlatishni boshlasin.</p>
+          <div class="bar"><div class="fill" style="width:0%"></div></div>
+          <p class="sp-son">0 / 5 task · 0%</p>
+        </summary>
+        <ul class="tasks"><li class=""><span class="box"></span><span>Vercel (bepul Hobby tarifi) va Neon (bepul tarifi) da production muhitini sozlash, muhit o'zgaruvchilari (<code>DATABASE_URL</code>, <code>TELEGRAM_BOT_TOKEN</code>, <code>SESSION_SECRET</code>) va HTTPS webhook'ni ulash</span></li><li class=""><span class="box"></span><span>Maxfiylik kelishuvi (oferta) ekrani: do'kon egasi birinchi kirishda ma'lumotlari faqat o'z do'koniga ko'rinishi va uchinchi tomonga berilmasligini tasdiqlashi</span></li><li class=""><span class="box"></span><span>Ma'lumotlar zaxira nusxasi va asosiy xatolar logini sozlash (Neon branch/snapshot yoki bepul eksport skripti + Vercel loglari)</span></li><li class=""><span class="box"></span><span>Ochiq savolni yopish: Neon va Vercel bepul tarif limitlarini real sinov ma'lumotlari bilan tekshirib, nechta minimarketgacha bepul ko'tarishini <code>DECISIONS.md</code>ga yozish</span></li><li class=""><span class="box"></span><span>Birinchi 1-2 ta tanish minimarketda sinovdan o'tkazish va 5 daqiqada tushunarlilik bo'yicha topilgan mayda noqulayliklarni tuzatish</span></li></ul>
+      </details></div>
+  <section class="panel"><h2>Keyingi qadam</h2><p>Keyingi: S1 kesimni boshlash — Next.js + Tailwind + Prisma skeleti va Neon bazasiga lokal ulanish. Keyin: Tovar va Operatsiya modellari, 4 ta seed tovar va kunlik kassa bosh ekrani.</p></section>
+  <section class="panel"><h2>Oxirgi hisobotlar</h2><ul class="log"><li><span class="log-s">S1</span>2026-12-29: boshlang'ich hujjatlar paketi va critic raundi yakunlandi (PRD.md, STACK.md, ROADMAP.md, DECISIONS.md, CRITIC.md, sprints/)</li></ul></section>
+
+  <footer>Bu sahifa sprints/ fayllaridan avtomatik yasaladi — qo'lda tahrirlamang. projectbuilder plugin</footer>
+</main>
+</body>
+</html>
